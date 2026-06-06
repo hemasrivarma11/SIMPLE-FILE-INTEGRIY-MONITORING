@@ -12,6 +12,7 @@ Uses Python's built-in hashlib module
 🛠️ Technologies Used
 Python 3
 Hashlib (SHA-256)
+
 📂 Project Structure
 FIM/
 │
